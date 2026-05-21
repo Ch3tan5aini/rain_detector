@@ -1,1 +1,2 @@
 pip install twilio
+pip freeze > requirements.txt
